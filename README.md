@@ -810,6 +810,7 @@ ESPN's public schedule and acts on each card:
 | 600061268 | missed | no | | | | | | |
 | 600061400 | missed | no | | | | | | |
 | 600061665 | missed | no | | | | | | |
+| 600062700 | missed | no | | | | | | |
 <!-- P8_FORWARD:END -->
 
 **What it can and cannot show.** A card has about 13 bouts. A handful of cards cannot
